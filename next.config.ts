@@ -14,10 +14,8 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  experimental: {
-    outputFileTracingIncludes: {
-      '/api/admin/cases/[caseId]/delegation-pdf': ['./public/fonts/**'],
-    },
+  outputFileTracingIncludes: {
+    '/api/admin/cases/[caseId]/delegation-pdf': ['./public/fonts/**'],
   },
 };
 
