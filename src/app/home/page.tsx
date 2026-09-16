@@ -144,6 +144,30 @@ export default async function HomePage() {
         <h2 style={{ fontSize: 16, fontWeight: 800, color: '#111827', margin: '0 0 12px', letterSpacing: '-0.01em' }}>
           이런 것도 도와드려요
         </h2>
+        {/* 행정사 매칭 — 법적 권한이 필요해 에프텀이 직접 대행할 수 없는 업무를 연결 */}
+        <Link href="/agent-match" style={{ textDecoration: 'none' }}>
+          <div style={{
+            background: 'linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%)',
+            borderRadius: 16, padding: '20px 18px', marginBottom: 12,
+            display: 'flex', alignItems: 'center', gap: 14, cursor: 'pointer',
+            boxShadow: '0 2px 10px rgba(37,99,235,0.18)',
+          }}>
+            <div style={{
+              width: 44, height: 44, borderRadius: 12, background: 'rgba(255,255,255,0.15)',
+              display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 20, flexShrink: 0,
+            }}>📋</div>
+            <div style={{ flex: 1, minWidth: 0 }}>
+              <p style={{ fontSize: 15, fontWeight: 800, color: '#fff', margin: '0 0 3px', letterSpacing: '-0.01em' }}>
+                행정사에게 맡기기
+              </p>
+              <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.75)', margin: 0, lineHeight: 1.45 }}>
+                상속·유족연금처럼 권한이 필요한 일은 행정사를 연결해드려요
+              </p>
+            </div>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" strokeWidth="2"><path d="M9 18l6-6-6-6" /></svg>
+          </div>
+        </Link>
+
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
           {/* 왼쪽: 전문가와 상담하기 */}
           <ChatOpenButton />
