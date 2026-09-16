@@ -144,6 +144,29 @@ export default async function HomePage() {
         <h2 style={{ fontSize: 16, fontWeight: 800, color: '#111827', margin: '0 0 12px', letterSpacing: '-0.01em' }}>
           이런 것도 도와드려요
         </h2>
+        {/* 내 데이터 자산 — 생전 관리 쪽 진입점 (사후 유산 정리와 짝) */}
+        <Link href="/my-assets" style={{ textDecoration: 'none' }}>
+          <div style={{
+            background: '#fff', borderRadius: 16, padding: '20px 18px', marginBottom: 12,
+            border: '1px solid #F0F0F0', boxShadow: '0 1px 6px rgba(0,0,0,0.04)',
+            display: 'flex', alignItems: 'center', gap: 14, cursor: 'pointer',
+          }}>
+            <div style={{
+              width: 44, height: 44, borderRadius: 12, background: '#EBF3FF',
+              display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 20, flexShrink: 0,
+            }}>🔍</div>
+            <div style={{ flex: 1, minWidth: 0 }}>
+              <p style={{ fontSize: 15, fontWeight: 800, color: '#111827', margin: '0 0 3px', letterSpacing: '-0.01em' }}>
+                내 데이터 자산 찾기
+              </p>
+              <p style={{ fontSize: 12, color: '#9CA3AF', margin: 0, lineHeight: 1.45 }}>
+                메일함을 AI가 읽어 지금 새는 구독료를 찾아드려요
+              </p>
+            </div>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D1D5DB" strokeWidth="2"><path d="M9 18l6-6-6-6" /></svg>
+          </div>
+        </Link>
+
         {/* 행정사 매칭 — 법적 권한이 필요해 에프텀이 직접 대행할 수 없는 업무를 연결 */}
         <Link href="/agent-match" style={{ textDecoration: 'none' }}>
           <div style={{
