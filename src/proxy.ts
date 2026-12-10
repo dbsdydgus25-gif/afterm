@@ -8,7 +8,7 @@ import { NextResponse, type NextRequest } from 'next/server'
 const OPEN = /^\/(admin|admin-login|auth|api)(\/|$)/
 
 const PAGE = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="에프텀 서비스가 중단되었습니다. 새로운 신청과 상담을 받지 않습니다."><title>에프텀 서비스 중단 안내</title>
+<meta name="description" content="에프텀 서비스가 중단되었습니다. 새로운 신청과 상담을 받지 않습니다."><title>에프텀 서비스 중단 안내</title><link rel="canonical" href="https://www.afterm.co.kr/">
 <style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F5F6F8;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#1A1B1E}
 main{max-width:420px;margin:24px;padding:40px 28px;background:#fff;border-radius:20px;text-align:center}
 h1{margin:0 0 16px;font-size:20px;font-weight:600;word-break:keep-all}p{margin:0 0 12px;font-size:15px;line-height:1.6;color:#4A4D55;word-break:keep-all}a{color:#1A1B1E}</style></head>
@@ -17,6 +17,8 @@ h1{margin:0 0 16px;font-size:20px;font-weight:600;word-break:keep-all}p{margin:0
 <p>이용 기록·개인정보 관련 문의는<br><a href="mailto:afterm001@gmail.com">afterm001@gmail.com</a> 으로 보내 주세요.</p></main></body></html>`
 
 export function proxy(req: NextRequest) {
+  // 대표 "구글은 심지어 vercel 이걸로 떠있더라": 예전 주소(afterm.vercel.app)로 오면 정식 주소로 영구 이동 → 검색도 정식 주소로 합쳐진다
+  if (req.headers.get('host') === 'afterm.vercel.app') return NextResponse.redirect(new URL(req.nextUrl.pathname, 'https://www.afterm.co.kr'), 308)
   if (OPEN.test(req.nextUrl.pathname)) {
     return NextResponse.next({ request: { headers: req.headers } })
   }
