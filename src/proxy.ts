@@ -11,7 +11,7 @@ const PAGE = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta n
 <meta name="robots" content="noindex,nofollow"><title>에프텀 서비스 중단 안내</title>
 <style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F5F6F8;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#1A1B1E}
 main{max-width:420px;margin:24px;padding:40px 28px;background:#fff;border-radius:20px;text-align:center}
-h1{margin:0 0 16px;font-size:22px;font-weight:600}p{margin:0 0 12px;font-size:15px;line-height:1.6;color:#4A4D55}a{color:#1A1B1E}</style></head>
+h1{margin:0 0 16px;font-size:20px;font-weight:600;word-break:keep-all}p{margin:0 0 12px;font-size:15px;line-height:1.6;color:#4A4D55;word-break:keep-all}a{color:#1A1B1E}</style></head>
 <body><main><h1>에프텀 서비스가 중단되었습니다</h1>
 <p>그동안 에프텀을 이용해 주셔서 감사합니다.<br>현재 모든 서비스 제공이 중단되어 새로운 신청과 상담을 받지 않습니다.</p>
 <p>이용 기록·개인정보 관련 문의는<br><a href="mailto:afterm001@gmail.com">afterm001@gmail.com</a> 으로 보내 주세요.</p></main></body></html>`
