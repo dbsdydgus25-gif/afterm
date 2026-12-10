@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     locale: 'ko_KR',
     type: 'website',
   },
-  robots: { index: true, follow: true },
+  robots: { index: false, follow: false }, // 2026-12-10 서비스 중단
   icons: { icon: '/favicon.ico' },
 }
 
